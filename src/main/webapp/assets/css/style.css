@@ -1,0 +1,131 @@
+:root {
+    --app-primary: #1d4ed8;
+    --app-primary-dark: #1e3a8a;
+    --app-bg: #f1f5f9;
+    --app-border: #e2e8f0;
+}
+
+body {
+    background-color: var(--app-bg);
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #1e293b;
+}
+
+/* Header */
+.app-header {
+    background: linear-gradient(135deg, var(--app-primary-dark) 0%, var(--app-primary) 100%);
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.12);
+}
+
+.app-logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+}
+
+/* Main card */
+.main-card {
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.search-form .input-group {
+    min-width: 320px;
+}
+
+@media (max-width: 576px) {
+    .search-form,
+    .search-form .input-group,
+    .toolbar-actions {
+        width: 100%;
+        min-width: 0;
+    }
+}
+
+/* Table */
+.rental-table thead th {
+    background-color: #f8fafc;
+    color: #475569;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    font-weight: 700;
+    padding: 0.9rem 0.75rem;
+    border-bottom: 2px solid var(--app-border);
+    white-space: nowrap;
+}
+
+.rental-table tbody td {
+    padding: 0.85rem 0.75rem;
+    border-color: #f1f5f9;
+}
+
+.rental-table tbody tr {
+    transition: background-color 0.15s ease;
+}
+
+.rental-table tbody tr.row-selected {
+    background-color: #eff6ff;
+}
+
+.room-code-badge {
+    display: inline-block;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: #1e40af;
+    background-color: #dbeafe;
+    border: 1px solid #bfdbfe;
+    padding: 0.2rem 0.55rem;
+    border-radius: 6px;
+}
+
+.payment-badge {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.28rem 0.65rem;
+    border-radius: 999px;
+}
+
+.payment-monthly {
+    color: #0369a1;
+    background-color: #e0f2fe;
+}
+
+.payment-quarterly {
+    color: #b45309;
+    background-color: #fef3c7;
+}
+
+.payment-yearly {
+    color: #047857;
+    background-color: #d1fae5;
+}
+
+.note-cell {
+    max-width: 280px;
+    word-break: break-word;
+}
+
+.form-check-input {
+    width: 1.15rem;
+    height: 1.15rem;
+    cursor: pointer;
+}
+
+/* Modal */
+.modal-content {
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.flatpickr-calendar {
+    z-index: 1065;
+}
